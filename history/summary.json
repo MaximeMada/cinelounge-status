@@ -4,20 +4,20 @@
     "url": "https://cinelounge.org/upptime.php",
     "icon": "https://icons.duckduckgo.com/ip3/cinelounge.org.ico",
     "slug": "cinelounge",
-    "status": "degraded",
-    "uptime": "99.16%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.16%",
-    "uptimeYear": "99.16%",
-    "time": 925,
-    "timeDay": 2848,
-    "timeWeek": 970,
-    "timeMonth": 925,
-    "timeYear": 925,
+    "status": "down",
+    "uptime": "97.32%",
+    "uptimeDay": "45.68%",
+    "uptimeWeek": "92.24%",
+    "uptimeMonth": "97.32%",
+    "uptimeYear": "97.32%",
+    "time": 920,
+    "timeDay": 3547,
+    "timeWeek": 983,
+    "timeMonth": 920,
+    "timeYear": 920,
     "dailyMinutesDown": {
       "2026-11-10": 345,
-      "2026-11-30": 0
+      "2026-11-30": 782
     }
   }
 ]
